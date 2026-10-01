@@ -1,0 +1,23 @@
+{
+  "_silence": {
+    "n_wav": 1500,
+    "n_npy": 1500,
+    "checked": 1500,
+    "orphans": [],
+    "missing": [],
+    "stale": [],
+    "wav_dir": "c:\\Users\\Taras Biletskyi\\Desktop\\Study\\PhD\\common-voice-ua-kws-corpus\\dataset\\raw\\_silence",
+    "stale_by_split": {
+      "train": 0,
+      "dev": 0,
+      "test": 0,
+      "unlisted": 0
+    },
+    "orphans_by_split": {
+      "train": 0,
+      "dev": 0,
+      "test": 0,
+      "unlisted": 0
+    }
+  }
+}

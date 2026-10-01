@@ -1,0 +1,7 @@
+run,snr_db,accuracy,n_samples,seed
+with_aug_s43,0,0.500831,1204,42
+with_aug_s43,5,0.567276,1204,42
+with_aug_s43,10,0.632890,1204,42
+with_aug_s43,15,0.682724,1204,42
+with_aug_s43,20,0.733389,1204,42
+with_aug_s43,clean,0.945183,1204,42

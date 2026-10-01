@@ -1,0 +1,68 @@
+2026-05-19 13:31:19.219453: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-19 13:31:20.164301: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO: Loading model: results/checkpoints/with_aug/best_model.keras
+2026-05-19 13:31:24.295877: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+INFO: Warden params: hop=30ms  avg=500ms  thr=0.7  suppression=1500ms
+WARNING: далі/train: 2 entries not in cache
+WARNING: два/train: 1 entries not in cache
+WARNING: два/test: 1 entries not in cache
+WARNING: добре/train: 3 entries not in cache
+WARNING: добре/dev: 2 entries not in cache
+WARNING: зараз/train: 5 entries not in cache
+WARNING: ні/train: 11 entries not in cache
+WARNING: ні/dev: 1 entries not in cache
+WARNING: ні/test: 3 entries not in cache
+WARNING: о�\ufffdь/train: 4 entries not in cache
+WARNING: о�\ufffdь/test: 1 entries not in cache
+WARNING: потім/train: 2 entries not in cache
+WARNING: потім/dev: 2 entries not in cache
+WARNING: потім/test: 2 entries not in cache
+WARNING: �\ufffdьогодні/train: 3 entries not in cache
+WARNING: так/train: 24 entries not in cache
+WARNING: так/dev: 2 entries not in cache
+WARNING: так/test: 7 entries not in cache
+WARNING: там/train: 15 entries not in cache
+WARNING: там/dev: 2 entries not in cache
+WARNING: там/test: 5 entries not in cache
+WARNING: три/train: 3 entries not in cache
+WARNING: тут/train: 16 entries not in cache
+WARNING: тут/dev: 1 entries not in cache
+INFO: Splits loaded — train: 9719, dev: 1252, test: 1204
+INFO:   train: 9719/9808 loaded (89 missing from cache, 0.91%)
+INFO:   dev: 1252/1262 loaded (10 missing from cache, 0.79%)
+INFO:   test: 1204/1223 loaded (19 missing from cache, 1.55%)
+INFO: Warden clips: 904 keyword, 150 unknown available
+INFO: Unknown clip filter: 106/150 clean (44 removed — keyword present in audio window)
+INFO: Background noise pool: 1500 silence clips
+INFO: Building Warden-style stream (max_duration=600s)...
+WARNING: Only 106 unknown clips; sampling with replacement to reach target 387
+INFO: Warden stream: 602s (10.0 min), 904 keyword clips, 387 unknown clips, 153 GT events
+INFO: Saved stream: results\stream\warden_stream_v2.wav  (602s)
+INFO: Saved GT events: results\stream\warden_stream_v2_gt.json  (153 events)
+INFO: Running streaming inference...
+INFO: Inference: 20040 hops, K=16, threshold=0.7, suppression=1500ms
+INFO:   1000/20040 hops (5%), 7 detections
+INFO:   2000/20040 hops (10%), 14 detections
+INFO:   3000/20040 hops (15%), 20 detections
+INFO:   4000/20040 hops (20%), 24 detections
+INFO:   5000/20040 hops (25%), 32 detections
+INFO:   6000/20040 hops (30%), 41 detections
+INFO:   7000/20040 hops (35%), 48 detections
+INFO:   8000/20040 hops (40%), 54 detections
+INFO:   9000/20040 hops (45%), 59 detections
+INFO:   10000/20040 hops (50%), 62 detections
+INFO:   11000/20040 hops (55%), 68 detections
+INFO:   12000/20040 hops (60%), 77 detections
+INFO:   13000/20040 hops (65%), 82 detections
+INFO:   14000/20040 hops (70%), 87 detections
+INFO:   15000/20040 hops (75%), 91 detections
+INFO:   16000/20040 hops (80%), 96 detections
+INFO:   17000/20040 hops (85%), 104 detections
+INFO:   18000/20040 hops (90%), 110 detections
+INFO:   19000/20040 hops (95%), 117 detections
+INFO:   20000/20040 hops (100%), 122 detections
+INFO: Inference complete: 123 total detections
+INFO: Scoring detections...
+INFO: Written: results\tables\streaming_eval_with_aug_warden_thr0p70.json
+INFO: matched=0.614  miss=0.288  wrong=0.098  FP/min=1.39

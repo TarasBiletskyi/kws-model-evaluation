@@ -1,0 +1,33 @@
+2026-05-25 19:22:57.896327: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-25 19:23:01.115681: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO: Loading model: results/checkpoints/with_aug/best_model.keras
+2026-05-25 19:23:13.195739: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+INFO: Loaded stream: results\stream\warden_stream_v2.wav  (602s, 153 GT events)
+INFO: Running streaming inference...
+INFO: Raw collection: 20040 hops, K=16 (no threshold/suppression)
+INFO:   1000/20040 hops (5%)
+INFO:   2000/20040 hops (10%)
+INFO:   3000/20040 hops (15%)
+INFO:   4000/20040 hops (20%)
+INFO:   5000/20040 hops (25%)
+INFO:   6000/20040 hops (30%)
+INFO:   7000/20040 hops (35%)
+INFO:   8000/20040 hops (40%)
+INFO:   9000/20040 hops (45%)
+INFO:   10000/20040 hops (50%)
+INFO:   11000/20040 hops (55%)
+INFO:   12000/20040 hops (60%)
+INFO:   13000/20040 hops (65%)
+INFO:   14000/20040 hops (70%)
+INFO:   15000/20040 hops (75%)
+INFO:   16000/20040 hops (80%)
+INFO:   17000/20040 hops (85%)
+INFO:   18000/20040 hops (90%)
+INFO:   19000/20040 hops (95%)
+INFO:   20000/20040 hops (100%)
+INFO: Raw collection complete: 20025 hops recorded
+INFO: Inference complete: 123 total detections
+INFO: Scoring detections...
+INFO: Written: results\tables\streaming_eval_with_aug_warden_thr0p70.json
+INFO: matched=0.621  miss=0.281  wrong=0.098  FP/min=1.30

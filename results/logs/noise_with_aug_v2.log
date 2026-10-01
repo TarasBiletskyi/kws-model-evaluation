@@ -1,0 +1,61 @@
+2026-05-25 19:11:47.459056: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-25 19:11:48.601545: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: \u0434\u0430\u043b\u0456/train: 2 entries not in cache
+WARNING: \u0434\u0432\u0430/train: 1 entries not in cache
+WARNING: \u0434\u0432\u0430/test: 1 entries not in cache
+WARNING: \u0434\u043e\u0431\u0440\u0435/train: 3 entries not in cache
+WARNING: \u0434\u043e\u0431\u0440\u0435/dev: 2 entries not in cache
+WARNING: \u0437\u0430\u0440\u0430\u0437/train: 5 entries not in cache
+WARNING: \u043d\u0456/train: 11 entries not in cache
+WARNING: \u043d\u0456/dev: 1 entries not in cache
+WARNING: \u043d\u0456/test: 3 entries not in cache
+WARNING: \u043e\u0441\u044c/train: 4 entries not in cache
+WARNING: \u043e\u0441\u044c/test: 1 entries not in cache
+WARNING: \u043f\u043e\u0442\u0456\u043c/train: 2 entries not in cache
+WARNING: \u043f\u043e\u0442\u0456\u043c/dev: 2 entries not in cache
+WARNING: \u043f\u043e\u0442\u0456\u043c/test: 2 entries not in cache
+WARNING: \u0441\u044c\u043e\u0433\u043e\u0434\u043d\u0456/train: 3 entries not in cache
+WARNING: \u0442\u0430\u043a/train: 24 entries not in cache
+WARNING: \u0442\u0430\u043a/dev: 2 entries not in cache
+WARNING: \u0442\u0430\u043a/test: 7 entries not in cache
+WARNING: \u0442\u0430\u043c/train: 15 entries not in cache
+WARNING: \u0442\u0430\u043c/dev: 2 entries not in cache
+WARNING: \u0442\u0430\u043c/test: 5 entries not in cache
+WARNING: \u0442\u0440\u0438/train: 3 entries not in cache
+WARNING: \u0442\u0443\u0442/train: 16 entries not in cache
+WARNING: \u0442\u0443\u0442/dev: 1 entries not in cache
+INFO: Splits loaded � train: 9719, dev: 1252, test: 1204
+INFO:   train: 9719/9808 loaded (89 missing from cache, 0.91%)
+INFO:   dev: 1252/1262 loaded (10 missing from cache, 0.79%)
+INFO:   test: 1204/1223 loaded (19 missing from cache, 1.55%)
+2026-05-25 19:11:53.404748: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+INFO: Processed 100/1204 samples
+INFO: Processed 200/1204 samples
+INFO: Processed 300/1204 samples
+INFO: Processed 400/1204 samples
+INFO: Processed 500/1204 samples
+INFO: Processed 600/1204 samples
+INFO: Processed 700/1204 samples
+INFO: Processed 800/1204 samples
+INFO: Processed 900/1204 samples
+INFO: Processed 1000/1204 samples
+INFO: Processed 1100/1204 samples
+INFO: Processed 1200/1204 samples
+INFO: SNR=     0: acc=0.5075  n=1204  top_pred=class[13] (36.1% of predictions)
+INFO: SNR=     5: acc=0.5988  n=1204  top_pred=class[13] (26.4% of predictions)
+INFO: SNR=    10: acc=0.6777  n=1204  top_pred=class[13] (20.5% of predictions)
+INFO: SNR=    15: acc=0.7301  n=1204  top_pred=class[13] (16.4% of predictions)
+INFO: SNR=    20: acc=0.7708  n=1204  top_pred=class[13] (14.8% of predictions)
+INFO: SNR= clean: acc=0.9551  n=1204  top_pred=class[9] (17.5% of predictions)
+
+Noise eval — with_aug (seed=42):
+  SNR=     0: acc=0.5075  top_pred='_silence' (36.1%)
+  SNR=     5: acc=0.5988  top_pred='_silence' (26.4%)
+  SNR=    10: acc=0.6777  top_pred='_silence' (20.5%)
+  SNR=    15: acc=0.7301  top_pred='_silence' (16.4%)
+  SNR=    20: acc=0.7708  top_pred='_silence' (14.8%)
+  SNR= clean: acc=0.9551  top_pred='так' (17.5%)
+
+Saved CSV  -> results\tables\noise_eval_with_aug.csv
+Saved JSON -> results\tables\noise_eval_with_aug.json

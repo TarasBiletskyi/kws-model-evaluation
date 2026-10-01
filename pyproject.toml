@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "kws-ua-model"
+version = "0.1.0"
+description = "DS-CNN model training and evaluation for Ukrainian KWS"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<2.0",
+    "librosa>=0.10",
+    "soundfile>=0.12",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.5",
+    "scipy>=1.10",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "tqdm>=4.66",
+    "tensorflow>=2.16,<2.18",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

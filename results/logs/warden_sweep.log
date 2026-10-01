@@ -1,0 +1,50 @@
+2026-05-19 14:35:16.731525: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-19 14:35:19.965528: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO: Loading model: results/checkpoints/with_aug/best_model.keras
+2026-05-19 14:35:32.779448: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+
+  thr  correctly  wrongly    miss   FP/min  n_det
+--------------------------------------------------
+ 0.60      0.647    0.150   0.203     1.49    137
+ 0.62      0.647    0.131   0.222     1.49    134
+ 0.64      0.634    0.131   0.235     1.39    131
+ 0.66      0.634    0.131   0.235     1.20    129
+ 0.68      0.621    0.111   0.268     1.20    124
+ 0.70      0.621    0.098   0.281     1.30    123
+ 0.72      0.601    0.092   0.307     1.20    118
+ 0.74      0.595    0.078   0.327     1.10    114
+ 0.76      0.582    0.065   0.353     1.10    110
+ 0.78      0.575    0.065   0.359     0.80    106
+ 0.80      0.569    0.059   0.373     0.70    103
+ 0.82      0.562    0.059   0.379     0.50    100
+ 0.84      0.556    0.046   0.399     0.60     98
+ 0.86      0.549    0.046   0.405     0.50     96
+ 0.88      0.529    0.046   0.425     0.40     92
+ 0.90      0.497    0.026   0.477     0.50     85
+ 0.92      0.477    0.026   0.497     0.40     81
+ 0.94      0.464    0.026   0.510     0.40     79
+INFO: Loaded stream: results\stream\warden_stream_v2.wav  (602s, 153 GT events)
+INFO: Sweep mode: collecting raw per-hop probabilities (single inference pass)...
+INFO: Raw collection: 20040 hops, K=16 (no threshold/suppression)
+INFO:   1000/20040 hops (5%)
+INFO:   2000/20040 hops (10%)
+INFO:   3000/20040 hops (15%)
+INFO:   4000/20040 hops (20%)
+INFO:   5000/20040 hops (25%)
+INFO:   6000/20040 hops (30%)
+INFO:   7000/20040 hops (35%)
+INFO:   8000/20040 hops (40%)
+INFO:   9000/20040 hops (45%)
+INFO:   10000/20040 hops (50%)
+INFO:   11000/20040 hops (55%)
+INFO:   12000/20040 hops (60%)
+INFO:   13000/20040 hops (65%)
+INFO:   14000/20040 hops (70%)
+INFO:   15000/20040 hops (75%)
+INFO:   16000/20040 hops (80%)
+INFO:   17000/20040 hops (85%)
+INFO:   18000/20040 hops (90%)
+INFO:   19000/20040 hops (95%)
+INFO:   20000/20040 hops (100%)
+INFO: Raw collection complete: 20025 hops recorded

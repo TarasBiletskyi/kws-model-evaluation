@@ -1,0 +1,32 @@
+2026-05-19 13:45:22.666760: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-19 13:45:25.542322: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO: Loading model: results/checkpoints/no_aug/best_model.keras
+2026-05-19 13:45:36.493653: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+INFO: Loaded stream: results\stream\warden_stream_v2.wav  (602s, 153 GT events)
+INFO: Running streaming inference...
+INFO: Inference: 20040 hops, K=16, threshold=0.7, suppression=1500ms
+INFO:   1000/20040 hops (5%), 0 detections
+INFO:   2000/20040 hops (10%), 1 detections
+INFO:   3000/20040 hops (15%), 3 detections
+INFO:   4000/20040 hops (20%), 3 detections
+INFO:   5000/20040 hops (25%), 4 detections
+INFO:   6000/20040 hops (30%), 7 detections
+INFO:   7000/20040 hops (35%), 10 detections
+INFO:   8000/20040 hops (40%), 10 detections
+INFO:   9000/20040 hops (45%), 10 detections
+INFO:   10000/20040 hops (50%), 10 detections
+INFO:   11000/20040 hops (55%), 11 detections
+INFO:   12000/20040 hops (60%), 11 detections
+INFO:   13000/20040 hops (65%), 13 detections
+INFO:   14000/20040 hops (70%), 14 detections
+INFO:   15000/20040 hops (75%), 14 detections
+INFO:   16000/20040 hops (80%), 15 detections
+INFO:   17000/20040 hops (85%), 17 detections
+INFO:   18000/20040 hops (90%), 17 detections
+INFO:   19000/20040 hops (95%), 17 detections
+INFO:   20000/20040 hops (100%), 17 detections
+INFO: Inference complete: 17 total detections
+INFO: Scoring detections...
+INFO: Written: results\tables\streaming_eval_no_aug_warden_thr0p70.json
+INFO: matched=0.092  miss=0.908  wrong=0.000  FP/min=0.30

@@ -1,0 +1,20 @@
+# caches and build artefacts
+cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# large or regenerable results (see README)
+results/stream/*.wav
+results/stream/*.log
+results/misclassified_*/
+results/_pre_cache_fix_*/
+results/RESULTS.md
+
+# local working files
+paper/
+ukrainian_kws_project_context.md
+*.zip

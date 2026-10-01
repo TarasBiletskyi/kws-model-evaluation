@@ -1,0 +1,145 @@
+{
+  "run_name": "no_aug_s44",
+  "model": "results/checkpoints/no_aug_s44/best_model.keras",
+  "snr_db": null,
+  "seed": 42,
+  "stream_style": "natural",
+  "stream_source": "results/stream/stream.wav",
+  "n_keyword_sentences": null,
+  "n_distractor_sentences": null,
+  "inference_hop_ms": 100,
+  "inference_avg_window_ms": 1000,
+  "inference_threshold": 0.3,
+  "inference_suppression_ms": 1000,
+  "n_gt_events": 1013,
+  "n_detections": 31,
+  "matched": 15,
+  "wrong": 8,
+  "missed": 990,
+  "false_positives": 8,
+  "matched_rate": 0.014807502467917079,
+  "wrong_rate": 0.007897334649555774,
+  "miss_rate": 0.9772951628825272,
+  "false_positive_rate": 0.25806451612903225,
+  "false_positives_per_minute": 0.08629741254850001,
+  "stream_duration_s": 5562.1598125,
+  "per_class": {
+    "далі": {
+      "n_gt": 47,
+      "matched": 0,
+      "missed": 47,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 1.0
+    },
+    "два": {
+      "n_gt": 62,
+      "matched": 0,
+      "missed": 61,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 0.9838709677419355
+    },
+    "добре": {
+      "n_gt": 61,
+      "matched": 1,
+      "missed": 58,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.01639344262295082,
+      "miss_rate": 0.9508196721311475
+    },
+    "зараз": {
+      "n_gt": 54,
+      "matched": 1,
+      "missed": 53,
+      "wrong_detections": 1,
+      "false_positives": 1,
+      "matched_rate": 0.018518518518518517,
+      "miss_rate": 0.9814814814814815
+    },
+    "ні": {
+      "n_gt": 107,
+      "matched": 3,
+      "missed": 103,
+      "wrong_detections": 2,
+      "false_positives": 1,
+      "matched_rate": 0.028037383177570093,
+      "miss_rate": 0.9626168224299065
+    },
+    "один": {
+      "n_gt": 46,
+      "matched": 0,
+      "missed": 46,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 1.0
+    },
+    "ось": {
+      "n_gt": 66,
+      "matched": 8,
+      "missed": 58,
+      "wrong_detections": 4,
+      "false_positives": 1,
+      "matched_rate": 0.12121212121212122,
+      "miss_rate": 0.8787878787878788
+    },
+    "потім": {
+      "n_gt": 34,
+      "matched": 0,
+      "missed": 33,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 0.9705882352941176
+    },
+    "сьогодні": {
+      "n_gt": 28,
+      "matched": 0,
+      "missed": 28,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 1.0
+    },
+    "так": {
+      "n_gt": 266,
+      "matched": 2,
+      "missed": 262,
+      "wrong_detections": 1,
+      "false_positives": 5,
+      "matched_rate": 0.007518796992481203,
+      "miss_rate": 0.9849624060150376
+    },
+    "там": {
+      "n_gt": 91,
+      "matched": 0,
+      "missed": 91,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 1.0
+    },
+    "три": {
+      "n_gt": 29,
+      "matched": 0,
+      "missed": 29,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 1.0
+    },
+    "тут": {
+      "n_gt": 122,
+      "matched": 0,
+      "missed": 121,
+      "wrong_detections": 0,
+      "false_positives": 0,
+      "matched_rate": 0.0,
+      "miss_rate": 0.9918032786885246
+    }
+  }
+}

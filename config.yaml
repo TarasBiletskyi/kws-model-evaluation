@@ -1,0 +1,79 @@
+corpus_root: "../common-voice-ua-kws-corpus"
+dataset_dir: "{corpus_root}/dataset/cleaned"
+raw_dir: "{corpus_root}/dataset/raw"
+splits_dir: "{corpus_root}/splits"
+cache_dir: "cache/mfcc"
+results_dir: "results"
+
+classes:
+  - далі
+  - два
+  - добре
+  - зараз
+  - ні
+  - один
+  - ось
+  - потім
+  - сьогодні
+  - так
+  - там
+  - три
+  - тут
+  - _silence
+  - _unknown_
+
+audio:
+  sample_rate: 16000
+  clip_samples: 16000
+
+mfcc:
+  n_mfcc: 13
+  n_mels: 40
+  n_fft: 512
+  win_length: 400
+  hop_length: 160
+  n_frames: 98
+  n_features: 39
+
+model:
+  filters: 64
+  n_dscnn_blocks: 5
+  dropout: 0.2
+
+training:
+  batch_size: 64
+  epochs: 100
+  learning_rate: 1.0e-3
+  early_stopping_patience: 10
+  seed: 42
+
+augmentation:
+  time_shift_max_frames: 10
+  noise_snr_min_db: 5.0
+  noise_snr_max_db: 20.0
+  time_mask_max_frames: 10
+  freq_mask_max_bins: 8
+
+noise_eval:
+  snr_levels_db: [0, 5, 10, 15, 20]
+
+quantization:
+  n_representative_samples: 100
+
+streaming_eval:
+  stream_hop_ms: 100            # sliding window step
+  time_tolerance_ms: 750        # GT match window (Warden 2018 default)
+  confidence_threshold: 0.85    # min smoothed prob (natural stream)
+  suppression_ms: 1000          # min gap between detections
+  avg_window_ms: 1000           # rolling average history (K = avg/hop)
+  gap_range_ms: [300, 3000]     # Uniform(min, max) gap between sentences
+  distractor_ratio: 0.33        # fraction of non-keyword sentences in stream
+  stream_seed: 42
+
+  # Exact parameters from Warden (2018) test_streaming_accuracy.cc
+  # Applied automatically when --warden flag is used
+  warden_hop_ms: 30             # clip_stride_ms in test_streaming_accuracy.cc
+  warden_avg_window_ms: 500     # average_window_ms
+  warden_threshold: 0.70        # detection_threshold
+  warden_suppression_ms: 1500   # suppression_ms
+  warden_test_duration_s: 600   # test_duration_seconds (10 min)

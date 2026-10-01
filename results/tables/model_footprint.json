@@ -1,0 +1,555 @@
+{
+  "model": "results/checkpoints/with_aug/best_model.keras",
+  "tflite": "results/tflite/with_aug_int8.tflite",
+  "params": 30415,
+  "macs_per_inference": 25402560,
+  "max_activation_bytes_int8": 62720,
+  "fp32": {
+    "weight_bytes": 121660,
+    "file_bytes": 545100
+  },
+  "int8": {
+    "file_bytes": 56952,
+    "constant_bytes": 29764,
+    "scratch_bytes": 39480,
+    "largest_activation_bytes": 62720,
+    "peak_two_tensor_bytes": 125440,
+    "n_ops": 14,
+    "op_types": [
+      "CONV_2D",
+      "DEPTHWISE_CONV_2D",
+      "FULLY_CONNECTED",
+      "MEAN",
+      "SOFTMAX"
+    ],
+    "n_tensors": 44
+  },
+  "memory_estimate_bytes_hello_edge_definition": 155204,
+  "hello_edge_budgets": {
+    "S": {
+      "memory_kb": 80,
+      "mops": 6
+    },
+    "M": {
+      "memory_kb": 200,
+      "mops": 20
+    },
+    "L": {
+      "memory_kb": 500,
+      "mops": 80
+    }
+  },
+  "per_layer": [
+    {
+      "layer": "input_layer",
+      "type": "InputLayer",
+      "output_shape": [
+        98,
+        39,
+        1
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 3822
+    },
+    {
+      "layer": "conv2d",
+      "type": "Conv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 2624,
+      "macs": 2508800,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "dropout",
+      "type": "Dropout",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "depthwise_conv2d",
+      "type": "DepthwiseConv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 640,
+      "macs": 564480,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_1",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_1",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "conv2d_1",
+      "type": "Conv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 4160,
+      "macs": 4014080,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_2",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_2",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "dropout_1",
+      "type": "Dropout",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "depthwise_conv2d_1",
+      "type": "DepthwiseConv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 640,
+      "macs": 564480,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_3",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_3",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "conv2d_2",
+      "type": "Conv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 4160,
+      "macs": 4014080,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_4",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_4",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "dropout_2",
+      "type": "Dropout",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "depthwise_conv2d_2",
+      "type": "DepthwiseConv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 640,
+      "macs": 564480,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_5",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_5",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "conv2d_3",
+      "type": "Conv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 4160,
+      "macs": 4014080,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_6",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_6",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "dropout_3",
+      "type": "Dropout",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "depthwise_conv2d_3",
+      "type": "DepthwiseConv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 640,
+      "macs": 564480,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_7",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_7",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "conv2d_4",
+      "type": "Conv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 4160,
+      "macs": 4014080,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_8",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_8",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "dropout_4",
+      "type": "Dropout",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "depthwise_conv2d_4",
+      "type": "DepthwiseConv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 640,
+      "macs": 564480,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_9",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_9",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "conv2d_5",
+      "type": "Conv2D",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 4160,
+      "macs": 4014080,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "batch_normalization_10",
+      "type": "BatchNormalization",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 256,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "re_lu_10",
+      "type": "ReLU",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "dropout_5",
+      "type": "Dropout",
+      "output_shape": [
+        49,
+        20,
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 62720
+    },
+    {
+      "layer": "global_average_pooling2d",
+      "type": "GlobalAveragePooling2D",
+      "output_shape": [
+        64
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 64
+    },
+    {
+      "layer": "dense",
+      "type": "Dense",
+      "output_shape": [
+        15
+      ],
+      "params": 975,
+      "macs": 960,
+      "activation_bytes_int8": 15
+    },
+    {
+      "layer": "softmax",
+      "type": "Softmax",
+      "output_shape": [
+        15
+      ],
+      "params": 0,
+      "macs": 0,
+      "activation_bytes_int8": 15
+    }
+  ],
+  "note": "peak_two_tensor_bytes is a lower bound of the TFLite Micro arena (no scratch buffers, no alignment); MACs counted once per multiply-accumulate."
+}
