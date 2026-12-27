@@ -1,7 +1,7 @@
 # DS-CNN keyword spotting for Ukrainian: training and evaluation
 
 Training and evaluation code, trained models and result tables for the article
-*A Compact Keyword-Spotting Model Trained on Automatically Built Ukrainian Dataset*
+*A Compact Keyword-Spotting Model Trained on an Automatically Built Ukrainian Dataset*
 (T. Biletskyi, M. Pavlyk, 2026). The model is a depthwise-separable CNN (DS-CNN, Zhang et al. 2017)
 with 30,415 parameters that recognizes 13 Ukrainian keywords plus `_silence` and `_unknown_`
 classes. It is trained on the corpus produced by the companion pipeline
@@ -81,6 +81,8 @@ Further diagnostics used in the article: `src/noise_padding_diag.py` (noise on t
 the speech region only), `src/model_footprint.py` (MACs and memory of the INT8 model),
 `src/cache_audit.py` (checks the feature cache against the corpus WAVs) and
 `src/sweep_log_to_csv.py` (threshold sweep of the streaming decision stage).
+`python -m src.streaming_threshold_sweep` scores both saved streams at detection thresholds from
+0.20 to 0.99 and writes `results/tables/streaming_threshold_sweep.md`.
 
 Once a stream has been saved it is scored for other checkpoints with `--stream <wav>`; use
 `--run-name` to keep result files apart, for example the isolated-clip stream scored with the
@@ -118,3 +120,9 @@ python -m pytest tests/
 Please cite the article (reference to be completed on publication) and the dataset:
 T. Biletskyi, *Ukrainian KWS Dataset (13 keywords) and Pipeline*, 2026,
 https://github.com/TarasBiletskyi/common-voice-ua-kws-corpus.
+
+## License
+
+The code, the trained models, and the result tables are released under the
+[MIT License](LICENSE). The training data is dataset release v1.3 of the
+companion repository, published under CC BY 4.0.
